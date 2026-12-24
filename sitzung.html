@@ -48,6 +48,10 @@ p{margin:0 0 1em;max-width:62ch}
 .note{font-size:13px;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style id="sk-geno">
+.gpop .gill .opt span{height:auto;padding:6px 11px;text-align:left;white-space:normal;line-height:1.25}
+.gpop .gill .opt svg{flex:none;width:24px;height:24px}
+</style>
 <style id="sk-app">
 /* SystemKoffer: nur der Sitzungsraum, ohne Video */
 html,body{background:#141A21!important}
@@ -141,15 +145,7 @@ html.skcall .online.inroom .session .dk{flex:1 0 18%;max-width:none;min-height:4
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="mark" viewBox="0 0 120 120">
-      <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round">
-        <path d="M75.8,57.2 A16,16 0 1 1 62.8,44.2"/>
-        <path d="M87.3,50.1 A29,29 0 1 1 69.9,32.8"/>
-        <path d="M97.8,41.6 A42,42 0 1 1 78.4,22.3"/>
-      </g>
-      <circle cx="60" cy="60" r="5" fill="currentColor"/>
-      <circle cx="99" cy="21" r="6" fill="currentColor"/>
-    </symbol>
+    <symbol id="mark" viewBox="0 0 48 48"><g fill="none" stroke="none" stroke-linecap="round"><path d="M18 12V8.5a2.5 2.5 0 0 1 2.5-2.5h7a2.5 2.5 0 0 1 2.5 2.5V12" stroke="#C8963E" stroke-width="3"/><rect x="5" y="12" width="38" height="30" rx="6" stroke="#7FC4C2" stroke-width="2.6"/><g stroke="#7FC4C2" stroke-width="1.4"><path d="M24 18 31 23 31 31 24 36 17 31 17 23Z"/><path d="M24 18V36M17 23 31 31M31 23 17 31"/><path d="M17 27H9M31 27h8"/></g><g fill="#7FC4C2"><circle cx="24" cy="18" r="2.3"/><circle cx="31" cy="23" r="2.3"/><circle cx="31" cy="31" r="2.3"/><circle cx="24" cy="36" r="2.3"/><circle cx="17" cy="31" r="2.3"/><circle cx="17" cy="23" r="2.3"/><circle cx="9" cy="27" r="2"/><circle cx="39" cy="27" r="2"/></g><circle cx="24" cy="27" r="3.6" fill="#C8963E"/></g></symbol>
     <pattern id="geno" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(45) scale(1.6)" style="color:var(--pat)"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18.0" y="18.0" width="24" height="24" rx="2.5"/><circle cx="90" cy="30" r="12"/><circle cx="30" cy="90" r="12"/><rect x="78.0" y="78.0" width="24" height="24" rx="2.5"/><path d="M30,42 V54 H90 V42 M60,54 V66 M30,66 H90 M30,66 V78 M90,66 V78"/><path d="M90,102 V114 H120 M0,114 H30 V102 M0,114 V120 M120,114 V120"/><path d="M0,0 V6 H30 V18 M120,0 V6 H90 V18"/><rect x="25.0" y="25.0" width="10" height="10" rx="2.5"/><circle cx="90" cy="30" r="5"/></g><g fill="currentColor" stroke="none"><path d="M60,61 L65,66 L60,71 L55,66Z"/><path d="M0,109 L5,114 L0,119 L-5,114Z"/><path d="M120,109 L125,114 L120,119 L115,114Z"/></g></pattern>
     <pattern id="geno2" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(45) scale(1.6)" style="color:#634E42"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18.0" y="18.0" width="24" height="24" rx="2.5"/><circle cx="90" cy="30" r="12"/><circle cx="30" cy="90" r="12"/><rect x="78.0" y="78.0" width="24" height="24" rx="2.5"/><path d="M30,42 V54 H90 V42 M60,54 V66 M30,66 H90 M30,66 V78 M90,66 V78"/><path d="M90,102 V114 H120 M0,114 H30 V102 M0,114 V120 M120,114 V120"/><path d="M0,0 V6 H30 V18 M120,0 V6 H90 V18"/><rect x="25.0" y="25.0" width="10" height="10" rx="2.5"/><circle cx="90" cy="30" r="5"/></g><g fill="currentColor" stroke="none"><path d="M60,61 L65,66 L60,71 L55,66Z"/><path d="M0,109 L5,114 L0,119 L-5,114Z"/><path d="M120,109 L125,114 L120,119 L115,114Z"/></g></pattern>
     <pattern id="geno3" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(45) scale(.92)" style="color:#7F9A6C"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18.0" y="18.0" width="24" height="24" rx="2.5"/><circle cx="90" cy="30" r="12"/><circle cx="30" cy="90" r="12"/><rect x="78.0" y="78.0" width="24" height="24" rx="2.5"/><path d="M30,42 V54 H90 V42 M60,54 V66 M30,66 H90 M30,66 V78 M90,66 V78"/><path d="M90,102 V114 H120 M0,114 H30 V102 M0,114 V120 M120,114 V120"/><path d="M0,0 V6 H30 V18 M120,0 V6 H90 V18"/><rect x="25.0" y="25.0" width="10" height="10" rx="2.5"/><circle cx="90" cy="30" r="5"/></g><g fill="currentColor" stroke="none"><path d="M60,61 L65,66 L60,71 L55,66Z"/><path d="M0,109 L5,114 L0,119 L-5,114Z"/><path d="M120,109 L125,114 L120,119 L115,114Z"/></g><g fill="#F7F3E6" stroke="none" opacity=".9"><path d="M60,22 L63.04,26.96 L68,30 L63.04,33.04 L60,38 L56.96,33.04 L52,30 L56.96,26.96Z"/><path d="M60,82 L63.04,86.96 L68,90 L63.04,93.04 L60,98 L56.96,93.04 L52,90 L56.96,86.96Z"/><path d="M0,54 L2.2800000000000002,57.72 L6,60 L2.2800000000000002,62.28 L0,66 L-2.2800000000000002,62.28 L-6,60 L-2.2800000000000002,57.72Z"/><path d="M120,54 L122.28,57.72 L126,60 L122.28,62.28 L120,66 L117.72,62.28 L114,60 L117.72,57.72Z"/><circle cx="30" cy="30" r="2.2"/><circle cx="90" cy="90" r="2.2"/></g><g fill="none" stroke="#F7F3E6" stroke-width="1.2" opacity=".55"><circle cx="60" cy="30" r="12"/><circle cx="60" cy="90" r="12"/></g></pattern>
@@ -812,6 +808,7 @@ html.nosc .online{isolation:auto;z-index:70}
                 <button type="button" data-ga="bro">+ Bruder</button>
                 <button type="button" data-ga="sis">+ Schwester</button>
                 <button type="button" data-ga="parents">+ Eltern</button>
+                <button type="button" id="gPair" aria-pressed="false" title="Paarlinie zwischen zwei vorhandenen Personen. Am Computer auch: Shift gedrückt halten und zwei Personen anklicken">Paarlinie</button>
                 <button type="button" id="gRel" aria-haspopup="dialog" aria-expanded="false">Beziehungslinie</button>
                 <button type="button" id="gDet" aria-pressed="true" title="Beruf, Religion usw. unter den Namen ein- oder ausblenden">Angaben</button>
                 <button type="button" id="gEdit" aria-haspopup="dialog">Bearbeiten</button>
@@ -2052,7 +2049,7 @@ document.addEventListener('pointerdown',e=>{if(!symp.hidden&&!symp.contains(e.ta
 scUI();
 /* Genogramm (Symbole nach McGoldrick/Gerson/Petry 2008), 4 Generationen */
 const GROW=[100,265,430,595,760],GLAB=['Urgroßeltern','Großeltern','Eltern','Indexperson','Kinder'];
-const GF={m:'Männlich',w:'Weiblich',u:'Keine Information',tw:'Frau (früher Mann)',tm:'Mann (früher Frau)',pet:'Haustier',preg:'Schwangerschaft',fehl:'Fehlgeburt',abb:'Schwangerschaftsabbruch',tot:'Totgeburt',inst:'Therapeutische Einrichtung'};
+const GF={m:'Männlich',w:'Weiblich',nb:'Nichtbinär',tm:'Trans männlich',tw:'Trans weiblich',u:'Keine Information',pet:'Haustier',preg:'Schwangerschaft',fehl:'Fehlgeburt',abb:'Schwangerschaftsabbruch',tot:'Totgeburt',inst:'Therapeutische Einrichtung'};
 const GSMALL=['fehl','abb','tot'];
 const GU={ehe:'Ehe',zus:'Zusammenlebend / sexuelle Beziehung',fest:'Feste Beziehung',affaere:'Heimliche Affäre',getr:'Getrennt lebend',versT:'Versöhnung nach Trennphase',gesch:'Geschieden',versS:'Versöhnung nach Scheidung'};
 const GR={pos:['positive Beziehung','#5E8046'],eng:['eng','#5E8046'],versch:['verschmolzen','#5E8046'],affin:['seelische Verbindung / Affinität','#5E8046'],fokus:['fokussiert auf','#A07A47'],pflege:['Pflegeperson','#A07A47'],dist:['distanziert','#8A7560'],bruch:['Bruch','#A4503A'],gekittet:['Bruch, wieder gekittet','#A4503A'],feind:['feindlich','#A4503A'],engfeind:['eng-feindlich','#A4503A'],negfokus:['negativ fokussiert auf','#A4503A'],koerp:['körperlicher Missbrauch (Gewalt)','#8E3A2E'],emot:['emotionaler Missbrauch','#8E3A2E'],sex:['sexueller Missbrauch','#8E3A2E']};
@@ -2063,6 +2060,47 @@ const G0=()=>({nid:8,det:true,p:[{id:1,n:'Großvater',f:'m',g:1,x:220},{id:2,n:'
   u:[{id:1,a:1,b:2,t:'ehe'},{id:2,a:3,b:4,t:'ehe'},{id:3,a:5,b:6,t:'ehe'}],r:[]});
 let gn=G0(),gsel={k:'p',id:7},gRelMode=null,gBuilt=false,gDraw=()=>{},gTxt='',gLane={},gOff={},gAnc={},gLayoutFn=()=>{},gSecs=new Set(['fam']);
 const gP=id=>gn.p.find(p=>p.id===id),gUn=id=>gn.u.find(u=>u.id===id);
+const GRED='#A5121B',GHUM=['m','w','nb','tm','tw','u'];
+/* Krankheit und Sucht: Merkmale a (Krankheit) und b (Sucht) ergeben zusammen das Symbol */
+const GILL=[['','Keine Angabe'],['ill','Physische oder psychische Krankheit'],['sub','Alkohol- oder Drogenmissbrauch'],['subv','Verdacht auf Alkohol- oder Drogenmissbrauch'],['illr','Physische oder psychische Krankheit in Remission'],
+  ['ill subr','Alkohol- oder Drogenmissbrauch in Remission, aber mit physischen oder psychischen Problemen'],['subr','Alkohol- oder Drogenmissbrauch in Remission'],['ill sub','Schwere physische oder psychische Probleme mit Alkohol- oder Drogenmissbrauch'],
+  ['illr subr','Alkohol- oder Drogenmissbrauch mit physischen oder psychischen Problemen, beides in Remission'],['ill subv','Physische oder psychische Krankheit und Verdacht auf Missbrauch'],['illr sub','Krankheit in Remission, mit Alkohol- oder Drogenmissbrauch'],['illr subv','Krankheit in Remission, Verdacht auf Missbrauch']];
+const gIll=p=>[p.ill?'ill':p.illr?'illr':'',p.sub?'sub':p.subr?'subr':p.subv?'subv':''].filter(Boolean).join(' ');
+const gIllDraw=(key,r,w,hatch)=>{const k=key.split(' '),h=x=>k.includes(x),R=(x,y,a,b,f)=>`<rect x="${x}" y="${y}" width="${a}" height="${b}" fill="${f}" stroke="none"/>`,L=d=>`<path d="${d}" stroke="${GRED}" stroke-width="${w}" fill="none"/>`;let o='';
+  if(h('sub'))o+=R(-r,0,2*r,r,GRED);if(h('subv'))o+=hatch+L(`M${-r},0H${r}`);if(h('subr'))o+=R(-r,0,r,r,GRED)+L(`M${-r},0H${r}`);
+  if(h('ill'))o+=R(-r,-r,r,2*r,GRED);if(h('illr'))o+=R(-r,0,r,r,GRED)+L(`M0,${-r}V${r}`);return o};
+const gIllMini=key=>`<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="#FFFDF8" stroke="none"/><g transform="translate(12,12)">${gIllDraw(key,9,1.6,`<path d="M-8,9L-3,0M-3,9L2,0M2,9L7,0" stroke="${GRED}" stroke-width="1.4" fill="none"/>`)}</g><rect x="3" y="3" width="18" height="18" fill="none" stroke="#4A3A30"/></svg>`;
+/* Paarlinie zwischen zwei vorhandenen Personen (u.sh), auch über Generationen: u.a ist immer die Person der jüngeren Generation */
+const gX=u=>{const A=gP(u.a),B=u.b&&gP(u.b);return !!(A&&B&&A.g!==B.g)};
+/* Weg der generationsübergreifenden Paarlinie: seitlich aus B heraus (xs), in einer freien Spalte nach unten (xc), unter A hindurch */
+function gRoute(u){const A=gP(u.a),B=gP(u.b),rows=gn.p.filter(q=>q.g>B.g&&q.g<=A.g),need=u.txt?gTW(u.txt,12)+gNameHW(A)+20:0;
+  const free=x=>x>=122&&rows.every(q=>x<q.x-gLeft(q)-8||x>q.x+gRight(q)+8),XS=[B.x-gLeft(B)-10,B.x+gRight(B)+10];
+  const XC=XS.concat(...rows.map(q=>[q.x-gLeft(q)-10,q.x+gRight(q)+10]));let best=null;
+  XS.forEach((xs,i)=>XC.forEach(xc=>{if(!free(xc))return;const c=Math.abs(xs-xc)+Math.abs(xc-A.x)+(xs!==xc?60:0)+(i&&gInfo(B).length?200:0)+(Math.abs(xc-A.x)<need?150:0);if(!best||c<best.c)best={c,xs,xc}}));
+  return best||{xs:XS[1],xc:XS[1]}}
+/* Samenspende: ein Spender-Symbol je Partnerschaft, rot gestrichelt von der leiblichen Mutter über den Spender zum Kind */
+const gDonU=u=>gn.p.some(k=>k.pu===u.id&&k.don);
+const gDonG=(a,b)=>Math.max(0,...gn.u.filter(gDonU).map(u=>{const w=gRight(a)+gLeft(b);if(u.b&&!gX(u))return(u.a===a.id&&u.b===b.id)||(u.a===b.id&&u.b===a.id)?w+Math.max(60,u.txt?2*(gTW(u.txt,12)+28):0):0;return u.a===a.id?w+72:0}));
+const gDonM=u=>{const A=gP(u.a),B=u.b&&gP(u.b);if(!B)return A;const k=gn.p.find(k=>k.pu===u.id&&k.don&&k.dm);if(k&&+k.dm===A.id)return A;if(k&&+k.dm===B.id)return B;const w=p=>p.f==='w';return w(A)===w(B)?(A.x<=B.x?A:B):w(A)?A:B};
+function gDonX(u,want){const A=gP(u.a),B=u.b&&!gX(u)&&gP(u.b);if(!B)return A.x+gRight(A)+32;const l=Math.min(A.x,B.x),r=Math.max(A.x,B.x),row=gn.p.filter(q=>q.g===A.g);
+  const free=x=>x>l&&x<r&&row.every(q=>x<q.x-gLeft(q)-26||x>q.x+gRight(q)+26);for(let i=0;i<=r-l;i+=2){if(free(want+i))return want+i;if(free(want-i))return want-i}return(l+r)/2}
+/* Einwanderung = zwei Wellen, zwei oder mehr Kulturen = eine Welle, quer über der Linie zur Person (früheres Merkmal migs zählt als Einwanderung) */
+const gWave=(y,w=17)=>`M${-w},${y+2}c${w*.3},-7 ${w*.65},-6 ${w},-2s${w*.7},5 ${w},-2`;
+const gWaves=p=>[...(p.migr?[-29,-37]:[]),...(p.kult?[p.migr?-51:-32]:[])];
+const gWaveMini=n=>`<svg viewBox="0 0 24 24" width="26" height="26" fill="none" aria-hidden="true"><path d="M12 1V14" stroke="#4A3A30" stroke-width="1.6"/><circle cx="12" cy="18.5" r="4.6" stroke="#4A3A30" stroke-width="1.6"/><g transform="translate(12,0) scale(.55)" stroke="${GRED}" stroke-width="3"><path d="${n===2?gWave(6)+gWave(15):gWave(11)}"/></g></svg>`;
+function gPairClean(){gn.p.forEach(p=>{if(p.migs){p.migr=true;delete p.migs}});gn.u.forEach(u=>{if(u.sh&&u.b&&!gP(u.b))u.b=null});gn.u=gn.u.filter(u=>!u.sh||(gP(u.a)&&(u.b||gn.p.some(k=>k.pu===u.id))))}
+function gPairEnd(){gRelMode=null;const b=$('#gPair');b.classList.remove('on');b.setAttribute('aria-pressed','false')}
+function gPairPick(id,sh){const p=gP(id),st=$('#gstat');if(!p)return;
+  if(!GHUM.includes(p.f)){st.textContent='Eine Paarlinie ist nur zwischen zwei Personen möglich.';return}
+  if(!gRelMode)gRelMode={pair:true,sh,a:null};
+  let A=gRelMode.a&&gP(gRelMode.a),B=p;
+  if(!A){gRelMode.a=id;gsel={k:null};$('#gpop').hidden=true;gDraw();st.textContent=`Paarlinie: ${p.n||GF[p.f]} gewählt. Jetzt die zweite Person anklicken${sh?' (Shift gedrückt halten)':''}.`;return}
+  if(A===B)return;gPairEnd();
+  let u=gn.u.find(u=>(u.a===A.id&&u.b===B.id)||(u.a===B.id&&u.b===A.id));const neu=!u;
+  if(neu){if(A.g<B.g)[A,B]=[B,A];u={id:gn.nid++,a:A.id,b:B.id,t:'zus',sh:true};gn.u.push(u)}
+  gsel={k:'u',id:u.id};gDraw();if(neu)gnChanged();gOpenUnion();
+  st.textContent=neu?'Paarlinie eingezeichnet. Hier die Art der Beziehung wählen; mit + Sohn/Tochter ein gemeinsames Kind eintragen.':'Zwischen diesen beiden Personen gibt es schon eine Paarlinie. Hier können Sie sie ändern.'}
+document.addEventListener('keyup',e=>{if(e.key==='Shift'&&gRelMode&&gRelMode.sh){gPairEnd();gDraw();$('#gstat').textContent='Paarlinie nicht eingezeichnet: Shift bitte gedrückt halten, bis beide Personen angeklickt sind.'}});
 const gToday=()=>{const d=new Date();return{y:d.getFullYear(),m:d.getMonth()+1,d:d.getDate()}};
 const gYr=(d,y)=>{const m=/^(\d{4})/.exec(d||'');return m?+m[1]:(/^\d{4}$/.test(String(y||'').trim())?+String(y).trim():null)};
 const gAge=p=>{const by=gYr(p.bd,p.by);if(!by)return p.age||'';let ref;if(p.dead){const dy=gYr(p.dd,p.dy);if(!dy)return p.age||'';ref=p.dd&&/^\d{4}-\d\d-\d\d$/.test(p.dd)?{y:dy,m:+p.dd.slice(5,7),d:+p.dd.slice(8,10)}:{y:dy}}else ref=gToday();
@@ -2078,13 +2116,13 @@ const gRight=p=>{const L=gInfo(p);let r=Math.max(36,gNameHW(p));if(L.length){con
 const gLeft=p=>Math.max(36,gNameHW(p));
 /* Platz für „Ort und Jahre“ über der Paarlinie zwischen den beiden Partnern */
 const gUTW=(a,b)=>{const u=gn.u.find(u=>u.txt&&((u.a===a.id&&u.b===b.id)||(u.a===b.id&&u.b===a.id)));if(!u)return 0;const tw=gTW(u.txt,12);return['getr','gesch','versT','versS'].includes(u.t)?2*(tw+28+Math.max(gNameHW(a),gNameHW(b))):tw+gNameHW(a)+gNameHW(b)+28};
-const gGap=(a,b)=>Math.max(112,gRight(a)+gLeft(b)+20,gUTW(a,b));
+const gGap=(a,b)=>Math.max(112,gRight(a)+gLeft(b)+20,gUTW(a,b),gDonG(a,b));
 const gLines=p=>Math.max(0,gInfo(p).length-4);
 function gnChanged(){rtcSendT({t:'gn',gn})}
 function gnApply(d){gn=d;if(gsel.k==='p'&&!gP(gsel.id))gsel={k:null};gDraw()}
 function gResolve(g){const row=gn.p.filter(p=>p.g===g).sort((a,b)=>a.x-b.x);let lp=null;row.forEach(p=>{p.x=Math.max(p.x,lp?lp.x+gGap(lp,p):170,170);lp=p})}
 function gNew(o){const p={id:gn.nid++,n:'',f:'u',...o};gn.p.push(p);gResolve(p.g);return p}
-function gUnionOf(p){return gn.u.filter(u=>u.a===p.id||u.b===p.id).pop()}
+function gUnionOf(p){const L=gn.u.filter(u=>(u.a===p.id||u.b===p.id)&&!(gX(u)&&u.b===p.id));return L.filter(u=>!u.sh).pop()||L.pop()}
 function gAddParents(p){if(p.g===0||p.pu)return null;const v=gNew({n:'Vater',f:'m',g:p.g-1,x:p.x-56}),m=gNew({n:'Mutter',f:'w',g:p.g-1,x:p.x+56});const u={id:gn.nid++,a:v.id,b:m.id,t:'ehe'};gn.u.push(u);p.pu=u.id;return u}
 function gAct(a){const su=gsel.k==='u'&&gUn(gsel.id),p=su?gP(su.a):gsel.k==='p'&&gP(gsel.id);if(!p)return;let np=null;
   if(a==='partner'){const f=p.f==='m'||p.f==='tm'?'w':'m',k=gn.u.filter(u=>(u.a===p.id||u.b===p.id)&&u.b).length,def=f==='w'?1:-1,side=k===1?-def:def,dist=k>=2?250:125;
@@ -2098,8 +2136,14 @@ function gAct(a){const su=gsel.k==='u'&&gUn(gsel.id),p=su?gP(su.a):gsel.k==='p'&
   if(np&&np.pu)gArrange(np.g);if(a==='partner'&&p.g<4)gArrange(p.g+1);
   if(np){gsel={k:'p',id:np.id}}gDraw();gnChanged();gSay();if(np)gOpenPerson(true)}
 /* Reihenfolge der Geschwister: älteste links. Ohne Geburtsdatum zählt das eingetragene Alter (geschätztes Geburtsjahr). */
-const gBKey=p=>{if(p.bd)return p.bd;const y=gYr(0,p.by);if(y)return y+'-99';const a=parseInt(p.age,10);if(!isNaN(a)&&a>=0){const ref=p.dead?gYr(p.dd,p.dy):gToday().y;if(ref)return String(ref-a).padStart(4,'0')+'-98'}return''};
-const gBirth=(a,b)=>{const ka=gBKey(a),kb=gBKey(b);return ka&&kb&&ka!==kb?(ka<kb?-1:1):a.x-b.x};
+const gBKey=p=>{const at=(d,y)=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(d||'');if(m)return +m[1]+(m[2]-1)/12+m[3]/372;y=gYr(d,y);return y?y+.5:null};
+  const b=at(p.bd,p.by);if(b!=null)return b;const a=parseInt(p.age,10);if(isNaN(a)||a<0)return null;
+  const t=gToday();return((p.dead?at(p.dd,p.dy):null)??t.y+(t.m-1)/12+t.d/372)-a-.5};
+/* Wer weder Geburtsdatum noch Alter hat, behält seinen Platz in der Reihe; alle anderen ordnen sich darum herum. Zwillinge bleiben nebeneinander. */
+function gSibs(ks){const cmp=(a,b)=>(a.k??0)-(b.k??0)||a.i-b.i,done=new Set(),un=[];ks=[...ks].sort((a,b)=>a.x-b.x);
+  ks.forEach(k=>{if(done.has(k.id))return;const j=k.twin&&ks.find(o=>o.id===k.twin&&!done.has(o.id)),m=(j?[k,j]:[k]).map((p,i)=>({p,i,k:gBKey(p)}));
+    m.forEach(o=>done.add(o.p.id));if(m.every(o=>o.k!=null))m.sort(cmp);const ko=m.find(o=>o.k!=null);un.push({m,i:un.length,k:ko?ko.k:null})});
+  const s=un.filter(u=>u.k!=null).sort(cmp);return un.flatMap(u=>(u.k!=null?s.shift():u).m.map(o=>o.p))}
 function gMove(p,dx,seen=new Set()){const u=p.pu&&gUn(p.pu);if(u){[u.a,u.b].forEach(id=>{const q=id&&gP(id);if(q&&!seen.has(q.id)){seen.add(q.id);gMove(q,dx,seen)}})}else p.x=Math.max(170,p.x+dx)}
 /* Pflegekind: eigene kleine Pflegefamilie rechts, Pfeil vom Kind dorthin; Pfeilspitze auf eine Person der leiblichen Familie ziehen = Pflege innerhalb der Familie */
 const gFF=id=>gn.p.filter(q=>q.ff===id);
@@ -2114,11 +2158,11 @@ function gFosterX(c){const rows=gFosterRow(c);let mx=170;gn.p.forEach(q=>{if(q.f
 function gFosterPlace(){gn.p.filter(c=>c.ct==='p'&&gFF(c.id).length).sort((a,b)=>a.id-b.id).forEach(c=>{const u=gn.u.find(u=>u.ff===c.id);if(!u)return;const A=gP(u.a),B=u.b&&gP(u.b);if(!A)return;
   const x0=gFosterX(c)+gLeft(A)-36,L=B?(A.x<B.x?A:B):A;if(L.x<x0){const d=x0-L.x;A.x+=d;if(B)B.x+=d}if(B){const[P,Q]=A.x<B.x?[A,B]:[B,A];Q.x=Math.max(Q.x,P.x+gGap(P,Q))}})}
 function gArrange(g){if(g<1||g>4)return;gLayoutFn();const kids=gn.p.filter(p=>p.g===g&&p.pu&&gUn(p.pu));const old=new Map(gn.p.map(p=>[p.id,p.x]));
-  const groups=[...new Set(kids.map(k=>k.pu))].map(id=>{const u=gUn(id),A=gP(u.a),B=u.b&&gP(u.b);const anc=gAnc[id]!=null?gAnc[id]:B?(A.x+B.x)/2:A.x;return{anc,ks:kids.filter(k=>k.pu===id).sort(gBirth)}}).sort((a,b)=>a.anc-b.anc);
+  const groups=[...new Set(kids.map(k=>k.pu))].map(id=>{const u=gUn(id),A=gP(u.a),B=u.b&&gP(u.b);const anc=gAnc[id]!=null?gAnc[id]:B?(A.x+B.x)/2:A.x;return{anc,ks:gSibs(kids.filter(k=>k.pu===id))}}).sort((a,b)=>a.anc-b.anc);
   let lp=null;groups.forEach(gr=>{const ks=gr.ks;let w=0;for(let i=1;i<ks.length;i++)w+=gGap(ks[i-1],ks[i]);let x=Math.max(gr.anc-w/2,lp?lp.x+gGap(lp,ks[0]):170,170);ks.forEach((k,i)=>{if(i)x+=gGap(ks[i-1],k);k.x=x;lp=k})});
-  gn.p.filter(p=>p.g===g&&!p.pu).forEach(p=>{const u=gn.u.find(u=>(u.a===p.id||u.b===p.id)&&u.b);if(!u)return;const q=gP(u.a===p.id?u.b:u.a);if(q&&q.pu)p.x+=q.x-old.get(q.id)});
+  gn.p.filter(p=>p.g===g&&!p.pu).forEach(p=>{const u=gn.u.find(u=>(u.a===p.id||u.b===p.id)&&u.b&&!gX(u));if(!u)return;const q=gP(u.a===p.id?u.b:u.a);if(q&&q.pu)p.x+=q.x-old.get(q.id)});
   gResolve(g)}
-function gDelete(){if(gsel.k==='p'){const id=gsel.id;gn.p=gn.p.filter(p=>p.id!==id);gn.r=gn.r.filter(r=>r.a!==id&&r.b!==id);gn.p.forEach(p=>{if(p.twin===id)p.twin=null});
+function gDelete(){if(gsel.k==='p'){const id=gsel.id;gn.u.filter(u=>u.sh&&u.a===id&&gX(u)).forEach(u=>{gn.p.forEach(k=>{if(k.pu===u.id)k.pu=null});gn.u=gn.u.filter(x=>x!==u)});gn.p=gn.p.filter(p=>p.id!==id);gn.r=gn.r.filter(r=>r.a!==id&&r.b!==id);gn.p.forEach(p=>{if(p.twin===id)p.twin=null});
     gn.u.forEach(u=>{if(u.a===id){u.a=u.b;u.b=null}else if(u.b===id)u.b=null});
     const dead=gn.u.filter(u=>u.a==null).map(u=>u.id);gn.u=gn.u.filter(u=>u.a!=null);gn.p.forEach(p=>{if(dead.includes(p.pu))p.pu=null})}
   else if(gsel.k==='u'){const u=gUn(gsel.id);if(!u)return;if(gn.p.some(p=>p.pu===u.id)){$('#gstat').textContent='Diese Verbindung hat Kinder – bitte zuerst die Kinder entfernen oder die Art der Beziehung ändern.';return}gn.u=gn.u.filter(x=>x!==u)}
@@ -2127,7 +2171,7 @@ function gDelete(){if(gsel.k==='p'){const id=gsel.id;gn.p=gn.p.filter(p=>p.id!==
   gsel={k:null};$('#gpop').hidden=true;gDraw();gnChanged()}
 function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
   const S=$('#gsvg'),COL='#4A3A30',BG='#FBF8F1',PAPER='#FFFDF8';
-  const shape=(f,k)=>{const r=20+k;return f==='m'||f==='tw'?`<rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}"/>`:f==='w'||f==='tm'?`<circle r="${r}"/>`:f==='u'?`<rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}" rx="7"/>`:
+  const shape=(f,k)=>{const r=20+k;return f==='m'||f==='tm'?`<rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}"/>`:f==='w'||f==='tw'?`<circle r="${r}"/>`:f==='nb'?`<path d="M${-r},${r}V0A${r},${r} 0 0 1 ${r},0V${r}Z"/>`:f==='u'?`<rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}" rx="7"/>`:
     f==='pet'?`<path d="M0,${-r}L${r},0L0,${r}L${-r},0Z"/>`:f==='preg'?`<path d="M0,${-r}L${r},${r*.85}L${-r},${r*.85}Z"/>`:f==='inst'?`<rect x="${-r-14}" y="${-r+2}" width="${2*r+28}" height="${2*r-4}"/>`:''};
   const curve=(A,B)=>{const ax=A.x,ay=GROW[A.g],bx=B.x,by=GROW[B.g];let cx=(ax+bx)/2,cy=(ay+by)/2;
     if(Math.abs(ay-by)<5)cy=ay-62-Math.min(60,Math.abs(bx-ax)*.08);else{const dx=bx-ax,dy=by-ay,l=Math.hypot(dx,dy);cx+=-dy/l*40;cy+=dx/l*40}
@@ -2156,21 +2200,28 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     return o+`<path class="hit" data-r="${r.id}" d="${d}" stroke="transparent" stroke-width="16" fill="none"/>`}
   function kidTop(k,yk){return k.f==='fehl'?yk-4:k.f==='abb'?yk:k.f==='u'&&k.pu?yk+16:GSMALL.includes(k.f)?yk-12:k.f==='inst'?yk-20:yk-21}
   function uni(u){const A=gP(u.a),B=u.b?gP(u.b):null;if(!A)return'';const y=GROW[A.g],sel=gsel.k==='u'&&gsel.id===u.id,kids=gn.p.filter(p=>p.pu===u.id);let o='',h='';
-    const lane=gLane[u.id]||0,tl=Math.max(gLines(A),B?gLines(B):0),yb=y+50+tl*15+lane*26,offA=(gOff[u.id]||{})[u.a]||0;
-    let d,mx,x0,x1;
-    if(B){const offB=(gOff[u.id]||{})[u.b]||0,[L,oL,R,oR]=A.x<B.x?[A,offA,B,offB]:[B,offB,A,offA];x0=L.x+oL;x1=R.x+oR;mx=(x0+x1)/2;d=`M${x0},${y+21}V${yb}H${x1}V${y+21}`}
+    const lane=gLane[u.id]||0,tl=Math.max(gLines(A),B?gLines(B):0),dk=kids.filter(k=>k.don),yb=y+50+tl*15+lane*26+(dk.length?14:0),yr=yb-9,offA=(gOff[u.id]||{})[u.a]||0;
+    let d,mx,x0,x1,xdon=0;
+    if(gX(u)){const r=gRoute(u),s=r.xs<B.x?-1:1,xa=A.x+offA;x0=Math.min(xa,r.xc);x1=Math.max(xa,r.xc);mx=(x0+x1)/2;d=`M${B.x+s*20*gSc(B)},${GROW[B.g]}H${r.xs}${r.xs===r.xc?'':`V${GROW[B.g+1]-60}H${r.xc}`}V${yb}H${xa}V${y+21}`}
+    else if(B){const offB=(gOff[u.id]||{})[u.b]||0,[L,oL,R,oR]=A.x<B.x?[A,offA,B,offB]:[B,offB,A,offA];x0=L.x+oL;x1=R.x+oR;mx=(x0+x1)/2;d=`M${x0},${y+21}V${yb}H${x1}V${y+21}`}
     else{x0=x1=mx=A.x+offA;d=`M${x0},${y+21}V${yb}`}
     if(kids.length&&A.g<4){const xs=kids.map(k=>k.x);const ex0=Math.min(x0,...xs),ex1=Math.max(x1,...xs);if(ex0<x0||ex1>x1)o+=`<path d="M${ex0},${yb}H${ex1}" stroke="${COL}" stroke-width="2"/>`;
+      const xd=dk.length?gDonX(u,dk.reduce((q,k)=>q+k.x,0)/dk.length+2.5):0;xdon=xd;
       const yk=GROW[A.g+1],done=new Set(),dash=k=>k.ct==='p'?' stroke-dasharray="6 4"':k.ct==='a'?' stroke-dasharray="5 3"':'';
       kids.forEach(k=>{if(done.has(k.id))return;const top=kidTop(k,yk),j=k.twin&&kids.find(x=>x.id===k.twin);
         if(j){done.add(k.id);done.add(j.id);const px=(k.x+j.x)/2,tj=kidTop(j,yk);o+=`<path d="M${px},${yb}L${k.x},${top}" stroke="${COL}" stroke-width="2"${dash(k)}/><path d="M${px},${yb}L${j.x},${tj}" stroke="${COL}" stroke-width="2"${dash(j)}/>`;
+          [k,j].forEach(q=>{if(q.don)o+=`<path d="M${px+2.5},${yr}L${q.x+5},${kidTop(q,yk)}" stroke="${GRED}" stroke-width="2" stroke-dasharray="5 3"/>`});
           if(k.twid||j.twid){const hy=yb+(top-yb)*.45;o+=`<path d="M${px+(k.x-px)*.45},${hy}H${px+(j.x-px)*.45}" stroke="${COL}" stroke-width="2"/>`}}
-        else if(k.don){const yh=yb-13,yc=Math.max(y+27,yh-18),mid=B&&k.x>x0+20&&k.x<x1-20,dx=mid?k.x-16:k.x+(k.x>=mx?16:-16),xr=mid?x1:k.x+2.5;o+=`<path d="M${k.x-2.5},${yb}V${top}" stroke="${COL}" stroke-width="2"/><path d="M${k.x+2.5},${yh}V${top}" stroke="${COL}" stroke-width="2" stroke-dasharray="5 3"/><path d="M${dx},${yc+6}V${yh}H${xr}" stroke="${COL}" stroke-width="1.8" fill="none" stroke-dasharray="5 3"/>`+(k.don==='e'?`<circle cx="${dx}" cy="${yc}" r="6.5" fill="${BG}" stroke="${COL}" stroke-width="1.8"/>`:`<rect x="${dx-6}" y="${yc-6}" width="12" height="12" fill="${BG}" stroke="${COL}" stroke-width="1.8"/>`)}
+        else if(k.don)o+=`<path d="M${k.x-2.5},${yr}V${top}" stroke="${GRED}" stroke-width="2"/><path d="M${k.x+2.5},${yr}V${top}" stroke="${GRED}" stroke-width="2" stroke-dasharray="5 3"/>`;
         else if(k.ct==='a')o+=`<path d="M${k.x-2.5},${yb}V${top}" stroke="${COL}" stroke-width="2"/><path d="M${k.x+2.5},${yb}V${top}" stroke="${COL}" stroke-width="2" stroke-dasharray="5 3"/>`;
         else o+=`<path d="M${k.x},${yb}V${top}" stroke="${COL}" stroke-width="2"${dash(k)}/>`;
         [k,j].filter(Boolean).forEach(q=>{const tq=kidTop(q,yk),my=(yb+tq)/2;
-          if(q.mig)gTxt+=`<text x="${q.x+9}" y="${my-(q.migs?12:-4)}" font-size="12" font-weight="600" fill="#58443A" paint-order="stroke" stroke="${BG}" stroke-width="6" stroke-linejoin="round">${esc(q.mig)}</text>`;
-          if(q.migs&&!j)o+=`<path d="M${q.x-7},${my+3}q3.5,-4 7,0t7,0M${q.x-7},${my+10}q3.5,-4 7,0t7,0" stroke="${COL}" stroke-width="1.8" fill="none"/>`})})}
+          if(q.mig)gTxt+=`<text x="${q.x+9}" y="${(gWaves(q).length?yb+17:my+4)}" font-size="12" font-weight="600" fill="#58443A" paint-order="stroke" stroke="${BG}" stroke-width="6" stroke-linejoin="round">${esc(q.mig)}</text>`;
+        })})
+      if(dk.length){const M=gDonM(u),so=(gOff[u.id]||{})[M.id]||0,s=xd<M.x?-1:1,xm=M.x+s*Math.max(9,s*so+6),ym=M.g===A.g?y+Math.sqrt(Math.max(0,400-(xm-M.x)**2))*gSc(M):yr,xs=dk.map(k=>k.twin&&kids.some(x=>x.id===k.twin)?(k.x+gP(k.twin).x)/2+2.5:k.x+2.5).concat(xd,M.g===A.g?xm:xd);
+        o+=`<path d="M${xm},${ym}V${yr}M${Math.min(...xs)},${yr}H${Math.max(...xs)}M${xd},${y+14}V${yr}" stroke="${GRED}" stroke-width="2" fill="none" stroke-dasharray="5 3"/><rect x="${xd-10}" y="${y-6}" width="20" height="20" fill="${PAPER}" stroke="${GRED}" stroke-width="2.2"/>`;
+        gTxt+=`<text x="${xd}" y="${y-13}" text-anchor="middle" font-size="11.5" font-weight="600" fill="${GRED}" paint-order="stroke" stroke="${BG}" stroke-width="4">Spender</text>`}
+    }
     if(sel)o=`<path d="${d}" stroke="#E8D29C" stroke-width="12" fill="none" opacity=".8"/>`+o;
     const da={zus:' stroke-dasharray="4 4"',fest:' stroke-dasharray="11 5"',affaere:' stroke-dasharray="4 4"'}[u.t]||'';
     o+=`<path d="${d}" stroke="${COL}" stroke-width="2" fill="none"${da}/>`;
@@ -2178,15 +2229,15 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     if(B){const sl=(x)=>`<path d="M${x-6},${yb+9}L${x+6},${yb-9}" stroke="${COL}" stroke-width="2"/>`,cr=x=>`<path d="M${x-8},${yb-8}L${x+8},${yb+8}" stroke="${COL}" stroke-width="2"/>`;
       if(u.t==='getr')o+=sl(mx);if(u.t==='versT')o+=sl(mx)+cr(mx);if(u.t==='gesch')o+=sl(mx-4)+sl(mx+4);if(u.t==='versS')o+=sl(mx-4)+sl(mx+4)+cr(mx);
       if(u.t==='affaere')o+=`<path d="M${mx},${yb-15}L${mx+8},${yb-2}H${mx-8}Z" fill="${COL}"/>`;
-      if(u.txt){const tx=['getr','gesch','versT','versS'].includes(u.t)?mx+16:mx;gTxt+=`<text x="${tx}" y="${yb-7}" text-anchor="${tx===mx?'middle':'start'}" font-size="12" fill="#58443A" paint-order="stroke" stroke="${BG}" stroke-width="6" stroke-linejoin="round">${esc(u.txt)}</text>`}
+      if(u.txt){const ds=dk.length&&!gX(u)?(gDonM(u).x<xdon?1:-1):0,tx=ds?xdon+ds*20:['getr','gesch','versT','versS'].includes(u.t)?mx+16:mx;gTxt+=`<text x="${tx}" y="${ds?yr-5:yb-7}" text-anchor="${ds?(ds>0?'start':'end'):tx===mx?'middle':'start'}" font-size="12" fill="#58443A" paint-order="stroke" stroke="${BG}" stroke-width="6" stroke-linejoin="round">${esc(u.txt)}</text>`}
       h=`<path class="hit" data-u="${u.id}" d="${d}" stroke="transparent" stroke-width="16" fill="none"/>`}
     return o+h}
   function gLayout(){gLane={};gOff={};gAnc={};
-    for(let g=0;g<5;g++){const us=gn.u.filter(u=>u.b&&gP(u.a)&&gP(u.b)&&gP(u.a).g===g).map(u=>{const a=gP(u.a).x,b=gP(u.b).x;return{u,l:Math.min(a,b),r:Math.max(a,b)}}).sort((x,y)=>(y.r-y.l)-(x.r-x.l));
+    for(let g=0;g<5;g++){const us=gn.u.filter(u=>u.b&&gP(u.a)&&gP(u.b)&&gP(u.a).g===g).map(u=>{const a=gP(u.a).x,b=gX(u)?gRoute(u).xc:gP(u.b).x;return{u,l:Math.min(a,b),r:Math.max(a,b)}}).sort((x,y)=>(y.r-y.l)-(x.r-x.l));
       const done=[];us.forEach(s=>{let ln=0;while(done.some(o=>o.ln===ln&&o.l<s.r&&s.l<o.r))ln++;s.ln=Math.min(ln,2);gLane[s.u.id]=s.ln;done.push(s)});
       us.forEach(s=>{let free=[[s.l,s.r]];us.forEach(o=>{if(o===s||(o.r-o.l)>=(s.r-s.l)||o.r<=s.l||o.l>=s.r)return;free=free.flatMap(([a,b])=>{const r=[];if(o.l>a)r.push([a,Math.min(b,o.l)]);if(o.r<b)r.push([Math.max(a,o.r),b]);return r.filter(([x,y])=>y-x>4)})});
         const best=free.sort((x,y)=>(y[1]-y[0])-(x[1]-x[0]))[0]||[s.l,s.r];gAnc[s.u.id]=(best[0]+best[1])/2})}
-    gn.p.forEach(p=>{const mine=gn.u.filter(u=>u.a===p.id||u.b===p.id);if(mine.length<2)return;
+    gn.p.forEach(p=>{const mine=gn.u.filter(u=>u.a===p.id||(u.b===p.id&&!gX(u)));if(mine.length<2)return;
       mine.sort((x,y)=>{const ox=gP(x.a===p.id?x.b:x.a),oy=gP(y.a===p.id?y.b:y.a);return (ox?ox.x:p.x)-(oy?oy.x:p.x)});
       mine.forEach((u,i)=>{(gOff[u.id]=gOff[u.id]||{})[p.id]=Math.round(-14+28*i/(mine.length-1))})})}
   const T=(y,s,fs,w,c,sw)=>`<text y="${y}" text-anchor="middle" font-size="${fs}"${w?` font-weight="${w}"`:''} fill="${c}" paint-order="stroke" stroke="${BG}" stroke-width="${sw}" stroke-linejoin="round">${esc(s)}</text>`;
@@ -2195,7 +2246,7 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     const sx=c.x,sy=GROW[c.g]+(c.small?19:25);let ex,ey,gh='';const t=c.fst&&c.fst.t&&gP(c.fst.t),u=gn.u.find(u=>u.ff===c.id);
     if(!t&&u){const A=gP(u.a),B=u.b&&gP(u.b);if(A){const mx=B?(A.x+B.x)/2:A.x,gg=Math.min(4,A.g+1),gy=GROW[gg],yb=GROW[A.g]+50+Math.max(gLines(A),B?gLines(B):0)*15+(gLane[u.id]||0)*26;
       gh+=`<path d="M${mx-3},${yb}V${gy-21}" stroke="${COL}" stroke-width="2"/><path d="M${mx+3},${yb}V${gy-21}" stroke="${COL}" stroke-width="2" stroke-dasharray="6 4"/>`;
-      gh+=`<g transform="translate(${mx},${gy}) scale(.86)"><g fill="${PAPER}" stroke="${COL}" stroke-width="2.2">${shape(c.f==='tw'?'m':c.f==='tm'?'w':c.f,0)}</g>${c.dead?`<path d="M-25,-25L25,25M25,-25L-25,25" stroke="${COL}" stroke-width="2.2"/>`:''}${gAge(c)?`<text y="6" text-anchor="middle" font-size="15" font-weight="700" fill="${COL}" paint-order="stroke" stroke="${PAPER}" stroke-width="5">${esc(gAge(c))}</text>`:''}</g>`;
+      gh+=`<g transform="translate(${mx},${gy}) scale(.86)"><g fill="${PAPER}" stroke="${COL}" stroke-width="2.2">${shape(c.f==='tm'?'m':c.f==='tw'?'w':c.f,0)}</g>${c.dead?`<path d="M-25,-25L25,25M25,-25L-25,25" stroke="${COL}" stroke-width="2.2"/>`:''}${gAge(c)?`<text y="6" text-anchor="middle" font-size="15" font-weight="700" fill="${COL}" paint-order="stroke" stroke="${PAPER}" stroke-width="5">${esc(gAge(c))}</text>`:''}</g>`;
       gTxt+=`<text x="${mx}" y="${gy+38}" text-anchor="middle" font-size="13" font-weight="600" fill="#3B2F26" paint-order="stroke" stroke="${BG}" stroke-width="5">${esc(c.n||'')}</text><text x="${mx}" y="${gy+(c.n?54:38)}" text-anchor="middle" font-size="11.5" font-style="italic" fill="#76624F" paint-order="stroke" stroke="${BG}" stroke-width="4">Pflegefamilie</text>`;
       ex=mx-24;ey=gy}}
     else if(t){const dir=t.x>=sx?-1:1;ex=t.x+dir*28;ey=GROW[t.g]}
@@ -2219,25 +2270,22 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     if(sm)o+=`<rect x="-16" y="-16" width="32" height="32" fill="transparent"/>`;
     else{
       if(p.ip&&f!=='pet')o+=`<g fill="none" stroke="${COL}" stroke-width="2">${shape(f,6)}</g>`;
-      const cp=f==='tw'?'m':f==='tm'?'w':f;
+      const cp=f==='tm'?'m':f==='tw'?'w':f;
       o+=`<g fill="${PAPER}" stroke="none">${shape(f,0)}</g><g clip-path="url(#gc-${cp})">`;
-      if(p.ill)o+=`<rect x="-36" y="-22" width="36" height="44" fill="${COL}"/>`;else if(p.illr)o+=`<rect x="-36" y="-22" width="36" height="44" fill="url(#ghatch2)"/>`;
-      if(p.sub)o+=`<rect x="-36" y="0" width="72" height="22" fill="${COL}"/>`;else if(p.subv)o+=`<rect x="-36" y="0" width="72" height="22" fill="url(#ghatch)"/>`;
-      if(p.illr)o+=`<path d="M0,-22V22" stroke="${COL}" stroke-width="2"/>`;if(p.subr)o+=`<path d="M-36,0H36" stroke="${COL}" stroke-width="2"/>`;
+      o+=gIllDraw(gIll(p),36,2,`<rect x="-36" y="0" width="72" height="22" fill="url(#ghatch)"/>`);
       o+=`</g><g fill="none" stroke="${COL}" stroke-width="2.2">${shape(f,0)}</g>`;
-      if(f==='tw')o+=`<circle r="14" fill="none" stroke="${COL}" stroke-width="2"/>`;if(f==='tm')o+=`<rect x="-10.5" y="-10.5" width="21" height="21" fill="none" stroke="${COL}" stroke-width="2"/>`;
-      if(p.ori)o+=`<path d="M-9,-11H9L0,6Z" fill="none" stroke="${COL}" stroke-width="1.8"/>`;
+      if(f==='tm')o+=`<circle r="19" fill="none" stroke="${COL}" stroke-width="2"/>`;if(f==='tw')o+=`<rect x="-13" y="-13" width="26" height="26" fill="none" stroke="${COL}" stroke-width="2"/>`;
+      if(p.ori&&GHUM.includes(f))o+=`<path d="M-15,-12H15L0,15Z" fill="none" stroke="${GRED}" stroke-width="2" stroke-linejoin="round"/>`;
       if(p.bi)o+=`<path d="M-9,-11H9L0,6Z" fill="none" stroke="${COL}" stroke-width="2.4" stroke-dasharray=".1 4" stroke-linecap="round"/>`;
       if(f==='u')o+=`<text y="6" text-anchor="middle" font-size="17" fill="${COL}">?</text>`;
       if(f==='pet'&&p.n==='')o+='';
             if(p.dead)o+=`<path d="M-25,-25L25,25M25,-25L-25,25" stroke="${COL}" stroke-width="2.2"/>`;
       const ag=gAge(p);if(ag)o+=`<text y="${p.ori||p.bi?17:6}" text-anchor="middle" font-size="14.5" font-weight="700" fill="${COL}" paint-order="stroke" stroke="${PAPER}" stroke-width="5" stroke-linejoin="round">${esc(ag)}</text>`;
       if(p.secret)o+=`<path d="M27,-36L36,-21H18Z" fill="${COL}"/>`;
-      if(p.migr)o+=`<path d="M-11,-21V-31q0,-7 6,-7q6,0 6,6" stroke="${COL}" stroke-width="1.8" fill="none"/>`;
-      if(p.kult)o+=`<path d="M11,-21V-30M11,-30l-6,-7M11,-30l6,-7" stroke="${COL}" stroke-width="1.8" fill="none"/>`;
+      {const W=gWaves(p),dy=p.ip?-6:0;if(W.length){if(!p.pu)o+=`<path d="M0,${-21+dy}V${Math.min(...W)+dy-9}" stroke="${COL}" stroke-width="2"/>`;o+=`<path d="${W.map(v=>gWave(v+dy)).join('')}" stroke="${GRED}" stroke-width="2.2" fill="none" stroke-linecap="round"/>`}}
       const subs=(p.smoke?'R':'')+(p.over?'Ü':'')+(p.lang?'S':'');if(subs)o+=`<text x="${f==='inst'?38:25}" y="27" font-size="11.5" font-weight="700" fill="${COL}">${subs}</text>`}
     o+='</g>';
-    const top=(p.migr||p.kult||p.secret?-44:-31)*sc-(p.ip?4:0);
+    const gw=gWaves(p),top=(gw.length&&!sm?Math.min(...gw)-12:p.secret?-44:-31)*sc-(p.ip?gw.length?7:4:0);
     {const yb=gYr(p.bd,p.by),yd=p.dead?gYr(p.dd,p.dy):null,lab=p.dead?(yb||yd?`${yb||'?'}–${yd||'?'}`:''):(yb?`* ${yb}`:'');if(lab)o+=`<text y="${top}" text-anchor="middle" font-size="12.5" font-weight="500" fill="#58443A" paint-order="stroke" stroke="${BG}" stroke-width="6" stroke-linejoin="round">${esc(lab)}</text>`}
     let ny=(sm?28:f==='inst'?34:(p.ip?44:38))*(p.small?.85:1);
     if(p.n)o+=T(ny,p.n,13.5,600,'#3B2F26',5);
@@ -2257,10 +2305,10 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     gTxt+=`<text x="${bot[0]-8}" y="${bot[1]+4}" text-anchor="end" font-size="11.5" fill="${c}" font-weight="600" paint-order="stroke" stroke="${BG}" stroke-width="5">Haushalt ${k}</text>`;
     if(sel)gHit+=P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${BG}" stroke="${c}" stroke-width="1.6" pointer-events="none"/>`).join('');
     gHit+=`<path class="hhit" data-h="${k}" d="${d}" fill="none" stroke="transparent" stroke-width="16"/>`});return o}
-  const defs=`<defs><pattern id="ghatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="${PAPER}"/><path d="M0,0V6" stroke="${COL}" stroke-width="2.2"/></pattern><pattern id="ghatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="6" height="6" fill="${PAPER}"/><path d="M0,0V6" stroke="${COL}" stroke-width="1.2"/></pattern>`+
-    ['m','w','u','pet','preg','inst'].map(f=>`<clipPath id="gc-${f}">${shape(f,0)}</clipPath>`).join('')+'</defs>';
-  gLayoutFn=gLayout;
-  gDraw=()=>{gFosterSync();for(let g=1;g<5;g++)gArrange(g);gFosterPlace();const W=Math.max(1080,...gn.p.map(p=>p.x+Math.max(150,gRight(p)+40)));
+  const defs=`<defs><pattern id="ghatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="${PAPER}"/><path d="M0,0V6" stroke="${GRED}" stroke-width="2.2"/></pattern><pattern id="ghatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="6" height="6" fill="${PAPER}"/><path d="M0,0V6" stroke="${COL}" stroke-width="1.2"/></pattern>`+
+    ['m','w','nb','u','pet','preg','inst'].map(f=>`<clipPath id="gc-${f}">${shape(f,0)}</clipPath>`).join('')+'</defs>';
+  gLayoutFn=gLayout;gDefs=defs;gPersonSvg=p=>`<g transform="translate(45,${50-GROW[3]})">${person({...p,g:3,x:0})}</g>`;
+  gDraw=()=>{gFosterSync();gPairClean();for(let g=1;g<5;g++)gArrange(g);gFosterPlace();const W=Math.max(1080,...gn.p.map(p=>p.x+Math.max(150,gRight(p)+40)));
     const ex=[0,1,2,3,4].map(g=>Math.max(0,...gn.p.filter(p=>p.g===g).map(p=>gLines(p)-1))*15);
     const has0=gn.p.some(p=>p.g===0);if(has0){GROW[0]=100;GROW[1]=GROW[0]+165+ex[0]}else{GROW[1]=100;GROW[0]=-65}for(let g=2;g<5;g++)GROW[g]=GROW[g-1]+165+ex[g-1];const H=GROW[4]+100+ex[4];
     S.setAttribute('viewBox',`0 0 ${W} ${H}`);
@@ -2270,6 +2318,7 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     {const t=gToday(),ds=String(t.d).padStart(2,'0')+'.'+String(t.m).padStart(2,'0')+'.'+t.y;o+=`<text x="${W-28}" y="38" text-anchor="end" font-size="13" fill="#76624F">Erstellt am <tspan font-weight="700" fill="#3B2F26">${ds}</tspan></text>`}
     S.innerHTML=o;S.style.fontFamily='Jost,sans-serif';gTools();const db=$('#gDet');if(db){db.classList.toggle('on',gn.det!==false);db.setAttribute('aria-pressed',gn.det!==false)}};
   const pt=e=>{const m=S.getScreenCTM().inverse(),q=S.createSVGPoint();q.x=e.clientX;q.y=e.clientY;return q.matrixTransform(m)};
+  S.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;gpop.style.pointerEvents='none';const frei=()=>{removeEventListener('pointerup',frei,true);removeEventListener('pointercancel',frei,true);setTimeout(()=>{gpop.style.pointerEvents=''},350)};addEventListener('pointerup',frei,true);addEventListener('pointercancel',frei,true)},true);
   let drag=null,lastDown={id:0,t:0};
   let hdrag=null;
   S.addEventListener('pointerdown',e=>{const fa=e.target.closest('[data-fa]');if(fa&&!gRelMode){const q=pt(e);fdrag={id:+fa.dataset.fa,x:q.x,y:q.y};gsel={k:'p',id:fdrag.id};S.setPointerCapture(e.pointerId);$('#gpop').hidden=true;gDraw();return}
@@ -2277,7 +2326,9 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     if(hh&&!gRelMode){const k=hh.dataset.h,P=hullPts(k).map(p=>p.slice());gn.hhs=gn.hhs||{};gn.hhs[k]=P;const q=pt(e);let bi=0,bd=1e9;P.forEach((p,i)=>{const d=Math.hypot(p[0]-q.x,p[1]-q.y);if(d<bd){bd=d;bi=i}});
       hdrag={k,i:bi,x:q.x,y:q.y};gsel={k:'h',id:k};S.setPointerCapture(e.pointerId);$('#gpop').hidden=true;gDraw();gSay();return}
     const g=e.target.closest('.gp'),hu=e.target.closest('[data-u]'),hr=e.target.closest('[data-r]');
+    if(gRelMode&&gRelMode.sh&&!e.shiftKey)gPairEnd();
     if(g){const id=+g.dataset.p;
+      if(gRelMode?gRelMode.pair:e.shiftKey){S.focus();gPairPick(id,e.shiftKey);return}
       if(gRelMode){if(!gRelMode.a){gRelMode.a=id;$('#gstat').textContent=`Jetzt die zweite Person anklicken (${GR[gRelMode.t][0]}).`;gDraw()}
         else if(gRelMode.a!==id){gn.r.push({id:gn.nid++,a:gRelMode.a,b:id,t:gRelMode.t});gRelMode=null;$('#gRel').classList.remove('on');$('#gstat').textContent='Beziehungslinie eingezeichnet. Anklicken zum Ändern oder Entfernen.';gDraw();gnChanged()}return}
       const now=Date.now(),dbl=lastDown.id===id&&now-lastDown.t<420;lastDown={id,t:now};
@@ -2295,15 +2346,15 @@ function buildGeno(){if(gBuilt){gDraw();return}gBuilt=true;
     else{c.fst=null;$('#gstat').textContent=`${c.n||'Das Kind'} lebt in einer eigenen Pflegefamilie (rechts). Namen per Doppelklick ändern.`}
     gDraw();gnChanged()};
   const up=()=>{if(fdrag){fdrop();return}drag=null;if(hdrag){hdrag=null;gn.hhs[gsel.id]=gn.hhs[gsel.id].map(p=>[Math.round(p[0]),Math.round(p[1])]);gnChanged()}};S.addEventListener('pointerup',up);S.addEventListener('pointercancel',up);
-  S.addEventListener('keydown',e=>{if((e.key==='Delete'||e.key==='Backspace')&&gsel.k){e.preventDefault();gDelete()}else if(e.key==='Enter'&&gsel.k==='p')gOpenPerson();else if(e.key==='Escape'){gRelMode=null;$('#gRel').classList.remove('on');gDraw()}
+  S.addEventListener('keydown',e=>{if((e.key==='Delete'||e.key==='Backspace')&&gsel.k){e.preventDefault();gDelete()}else if(e.key==='Enter'&&gsel.k==='p')gOpenPerson();else if(e.key==='Escape'){gPairEnd();$('#gRel').classList.remove('on');gDraw()}
     else if(gsel.k==='p'&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();const p=gP(gsel.id);gMove(p,e.key==='ArrowLeft'?-10:10);gDraw();gnChanged()}});
   gDraw();gSay()}
-function gSay(){const p=gsel.k==='p'&&gP(gsel.id);if(p){const n=gn.u.filter(u=>u.a===p.id||u.b===p.id).length;$('#gstat').textContent=`Ausgewählt: ${p.n||GF[p.f]} (${GLAB[p.g]}). `+(n>1?'Mehrere Partnerschaften: Paarlinie anklicken und dann + Sohn/Tochter, damit das Kind zur richtigen Partnerschaft gehört.':'Ergänzen mit den Knöpfen, Doppelklick für alle Angaben und Symbole.')}
+function gSay(){const p=gsel.k==='p'&&gP(gsel.id);if(p){const n=gn.u.filter(u=>u.a===p.id||u.b===p.id).length;$('#gstat').textContent=`Ausgewählt: ${p.n||GF[p.f]} (${GLAB[p.g]}). `+(n>1?'Mehrere Partnerschaften: Paarlinie anklicken und dann + Sohn/Tochter, damit das Kind zur richtigen Partnerschaft gehört.':'Ergänzen mit den Knöpfen, Doppelklick für alle Angaben und Symbole. Shift halten und zwei Personen anklicken = Paarlinie.')}
   else if(gsel.k==='h')$('#gstat').textContent=`Haushalt ${gsel.id}: Linie gedrückt halten und ziehen, um ihn auszudehnen – sie bleibt rund. „Entfernen“ löscht den Haushalt.`;
   else if(gsel.k==='u')$('#gstat').textContent='Paarlinie ausgewählt: Art und Jahre ändern, Seiten tauschen oder mit + Sohn/Tochter ein Kind dieser Partnerschaft eintragen.'}
 function gTools(){const su=gsel.k==='u'&&gUn(gsel.id),p=gsel.k==='p'&&gP(gsel.id);document.querySelectorAll('[data-ga]').forEach(b=>{const a=b.dataset.ga;if(su){b.disabled=!((a==='son'||a==='dau')&&gP(su.a)&&gP(su.a).g<4);return}b.disabled=!p||(a==='son'||a==='dau')&&p.g>=4||(a==='bro'||a==='sis')&&p.g===0||a==='parents'&&(p.g===0||!!p.pu)||p&&['pet','preg','fehl','abb','tot','inst'].includes(p.f)&&a!=='bro'&&a!=='sis'});
   $('#gEdit').disabled=!gsel.k||gsel.k==='h';$('#gDel').disabled=!gsel.k}
-const gMini={m:'<rect x="4" y="4" width="16" height="16"/>',w:'<circle cx="12" cy="12" r="8"/>',u:'<path d="M12 2v20"/>',tw:'<rect x="3" y="3" width="18" height="18"/><circle cx="12" cy="12" r="6"/>',tm:'<circle cx="12" cy="12" r="9"/><rect x="7.5" y="7.5" width="9" height="9"/>',
+const gMini={m:'<rect x="4" y="4" width="16" height="16"/>',w:'<circle cx="12" cy="12" r="8"/>',u:'<path d="M12 2v20"/>',nb:'<path d="M4 20V12A8 8 0 0 1 20 12V20Z"/>',tm:'<rect x="3" y="3" width="18" height="18"/><circle cx="12" cy="12" r="8.6"/>',tw:'<circle cx="12" cy="12" r="9"/><rect x="6.2" y="6.2" width="11.6" height="11.6"/>',
   pet:'<path d="M12 3l9 9-9 9-9-9z"/>',preg:'<path d="M12 4l8 15H4z"/>',fehl:'<path d="M12 2v12"/><circle cx="12" cy="15.5" r="3.2" fill="currentColor"/>',abb:'<path d="M12 2v12M6.5 8.5l11 11M17.5 8.5l-11 11"/>',tot:'<path d="M12 2v5"/><rect x="6" y="7" width="12" height="12"/><path d="M6 7l12 12M18 7L6 19"/>',inst:'<rect x="2" y="7" width="20" height="10"/>'};
 const gRelSvg=t=>{const c=GR[t][1],L='M2 7H44',Z='M2 7l4-4 4 8 4-8 4 8 4-8 4 8 4-8 4 8 4-4',A=`<path d="M44 7l-8-4.5v9z" fill="${c}"/>`;return ({pos:`<path d="${L}" stroke="${c}" stroke-width="2"/>`,eng:`<path d="M2 5H44M2 9H44" stroke="${c}" stroke-width="1.6"/>`,versch:`<path d="M2 3H44M2 7H44M2 11H44" stroke="${c}" stroke-width="1.4"/>`,
   affin:`<path d="M2 7q3-5 6 0t6 0 6 0 6 0 6 0 6 0 6 0" stroke="${c}" stroke-width="1.6" fill="none"/>`,fokus:`<path d="M2 7H36" stroke="${c}" stroke-width="2"/>${A}`,pflege:`<path d="M2 7H30" stroke="${c}" stroke-width="2"/><path d="M36 7l-8-4.5v9z" fill="${c}"/>${A}`,
@@ -2318,16 +2369,18 @@ function gOpenPerson(fresh){const p=gsel.k==='p'&&gP(gsel.id);if(!p)return;gpop.
   const sibs=p.pu?gn.p.filter(o=>o.pu===p.pu&&o.id!==p.id):[];
   const fam=(p.g>0?`<label class="pf">Eltern<select data-k="pu" class="gsl"><option value="">keine eingetragen</option>${gn.u.filter(u=>gP(u.a)&&gP(u.a).g===p.g-1).map(u=>{const A=gP(u.a),B=u.b&&gP(u.b);return `<option value="${u.id}"${p.pu===u.id?' selected':''}>${esc((A.n||GF[A.f])+(B?' & '+(B.n||GF[B.f]):''))}</option>`}).join('')}</select></label>`:'')+
     (p.pu?`<div class="row" role="radiogroup" aria-label="Kind"><span class="pl">Kind</span>${[['l','leiblich'],['p','Pflegekind'],['a','Adoptivkind']].map(([v,l])=>`<label class="opt"><input type="radio" name="gct" value="${v}"${(p.ct||'l')===v?' checked':''}><span>${l}</span></label>`).join('')}</div><p class="ghint"${p.ct==='p'?'':' hidden'}>Rechts erscheint eine eigene Pflegefamilie. Lebt das Kind in Pflege innerhalb der leiblichen Familie (Verwandtschaftspflege), ziehen Sie die Pfeilspitze auf die betreffende Person – die Pflegefamilie verschwindet dann.</p>`:'')+
+    (p.pu?(()=>{const u=gUn(p.pu),L=u?[u.a,u.b].map(i=>i&&gP(i)).filter(Boolean):[],m=u&&gP(u.a)?gDonM(u):null;return`<div class="row">${ck('don','Zeugung mit Samenspende (Spender wird eingezeichnet)')}</div>`+(L.length>1?`<label class="pf gdm"${p.don?'':' hidden'}>Leibliche Mutter bei Samenspende<select data-k="dm" class="gsl">${L.map(o=>`<option value="${o.id}"${m===o?' selected':''}>${esc(o.n||GF[o.f])}</option>`).join('')}</select></label>`:'')})():'')+
     (sibs.length?`<div class="row"><label class="pf" style="flex:1;min-width:180px">Zwilling mit<select data-k="twin" class="gsl"><option value="">–</option>${sibs.map(o=>`<option value="${o.id}"${p.twin===o.id?' selected':''}>${esc(o.n||GF[o.f])}</option>`).join('')}</select></label>${ck('twid','eineiig')}</div>`:'')+
     `<div class="row">${ck('ip','Indexperson (doppelte Linie)')}${ck('small','kleiner darstellen')}</div>`+
     `<label class="pf">Lebensform / Haushalt (gemeinsamer Haushalt wird eingekreist)<select data-k="hh" class="gsl">${[['','kein eingetragener Haushalt'],['A','Haushalt A (grün)'],['B','Haushalt B (karamell)'],['C','Haushalt C (rost)']].map(([v,l])=>`<option value="${v}"${(p.hh||'')===v?' selected':''}>${l}</option>`).join('')}</select></label>`;
   const info=`<div class="two">${GINFO.map(([k,l])=>inp(k,l)).join('')}</div>`+`<label class="pf">Notiz (wird immer gezeigt, bis 500 Zeichen)<textarea data-k="note" maxlength="500" rows="4" style="width:100%;resize:vertical;font:15px Jost,sans-serif;padding:8px 10px;border:1px solid #D9CDBB;border-radius:12px">${esc(p.note||'')}</textarea></label>`;
-  const mk=`<div class="row">${ck('ill','Physische/psychische Erkrankung')}${ck('illr','Abklingende Erkrankung')}${ck('sub','Substanzmissbrauch')}${ck('subv','Vermuteter Substanzmissbrauch')}${ck('subr','Überwundener Substanzmissbrauch')}</div>
-    <div class="row">${ck('don','Zeugung mit Samenspende')}${ck('secret','Familiengeheimnis ▲')}${ck('smoke','Raucher (R)')}${ck('over','Übergewicht (Ü)')}${ck('lang','Sprachprobleme (S)')}</div>`;
-  const mig=`<div class="row">${ck('migr','Migration (Symbol am Kopf)')}${ck('kult','Erfahrung mit 2+ Kulturen')}</div>`+(p.pu?`<div class="row"><label class="pf" style="flex:1;min-width:180px">Umzug/Migration an der Linie (z. B. Leipzig 2015)<input data-k="mig" maxlength="24" value="${esc(p.mig||'')}" autocomplete="off"></label>${ck('migs','Migrationszeichen ≈')}</div>`:'');
+  const mk=`<div class="row gill" role="radiogroup" aria-label="Krankheit und Sucht"><span class="pl">Sucht, physische oder psychische Krankheiten</span>${GILL.map(([v,l])=>`<label class="opt"><input type="radio" name="gil" value="${v}"${gIll(p)===v?' checked':''}><span>${gIllMini(v)}${l}</span></label>`).join('')}</div>
+    <div class="row">${ck('secret','Familiengeheimnis ▲')}${ck('smoke','Raucher (R)')}${ck('over','Übergewicht (Ü)')}${ck('lang','Sprachprobleme (S)')}</div>`;
+  const mig=`<div class="row">${ck('migr',gWaveMini(2)+'Einwanderung (zwei Wellen)')}${ck('kult',gWaveMini(1)+'Person, die in zwei oder mehr Kulturen lebt (eine Welle)')}</div>`+(p.pu?`<div class="row"><label class="pf" style="flex:1;min-width:180px">Umzug/Migration an der Linie (z. B. Leipzig 2015)<input data-k="mig" maxlength="24" value="${esc(p.mig||'')}" autocomplete="off"></label></div>`:'');
   gpop.innerHTML=`<p class="popT" id="gpopT">${fresh?'Neue Person':'Angaben zur Person'}</p>
   <label class="pf">Name<input data-k="n" maxlength="22" value="${esc(p.n||'')}" autocomplete="off" placeholder="z. B. Anna"></label>
   <div class="row" role="radiogroup" aria-label="Symbol"><span class="pl">Symbol</span>${Object.keys(GF).filter(f=>f!=='inst'||p.f==='inst').map(f=>`<label class="opt"><input type="radio" name="gf" value="${f}"${p.f===f?' checked':''}><span><svg viewBox="0 0 24 24">${gMini[f]}</svg>${GF[f]}</span></label>`).join('')}</div>
+  <div class="row">${ck('ori','LGBTQ+: lesbisch, schwul, bisexuell, asexuell, queer (Dreieck im Symbol)')}</div>
   <div class="two"><label class="pf">Geburtsdatum oder -jahr<input data-k="birth" maxlength="10" value="${esc(p.bd?gDE(p.bd):(p.by||''))}" inputmode="numeric" placeholder="z. B. 15.03.1979 oder 1979" autocomplete="off"></label>
   <div class="pf gdf"><label class="chk"><input type="checkbox" data-k="dead"${p.dead?' checked':''}>Verstorben</label><input data-k="death" maxlength="10" value="${esc(p.dd?gDE(p.dd):(p.dy||''))}" inputmode="numeric" placeholder="Sterbejahr oder -datum, z. B. 2018" autocomplete="off" aria-label="Sterbejahr oder Sterbedatum"${p.dead?'':' disabled'}></div></div>
   <p class="gage" id="gAgeInfo"></p>
@@ -2342,7 +2395,7 @@ function gAgeInfo(p){const el=$('#gAgeInfo');if(!el)return;const a=gAge(p),t=gTo
 function gOpenUnion(){const u=gUn(gsel.id);if(!u)return;gpop.dataset.k='u';
   gpop.innerHTML=`<p class="popT" id="gpopT">Paarbeziehung</p><div class="row" role="radiogroup" aria-label="Art">${Object.entries(GU).map(([k,l])=>`<label class="opt"><input type="radio" name="gu" value="${k}"${u.t===k?' checked':''}><span>${l}</span></label>`).join('')}</div>
   <div class="row"><label class="pf" style="flex:1;min-width:200px">Ort und Jahre – steht über der Paarlinie (z. B. Leipzig ∞ 1973, H 1970, GL 95, S 97)<input data-k="txt" maxlength="30" value="${esc(u.txt||'')}" autocomplete="off"></label><button type="button" data-x="inf" title="Heiratszeichen einfügen" aria-label="Heiratszeichen ∞ einfügen">∞</button></div>
-  <div class="pb"><button type="button" class="pri" data-x="ok">Fertig</button>${u.b?'<button type="button" data-x="swap">Seiten tauschen</button>':''}<button type="button" data-x="del">Verbindung entfernen</button></div>`;gpop.hidden=false}
+  <div class="pb"><button type="button" class="pri" data-x="ok">Fertig</button>${u.b&&!u.sh?'<button type="button" data-x="swap">Seiten tauschen</button>':''}<button type="button" data-x="del">Verbindung entfernen</button></div>`;gpop.hidden=false}
 function gOpenRel(edit){gpop.dataset.k=edit?'r':'rnew';const r=edit&&gn.r.find(x=>x.id===gsel.id);
   gpop.innerHTML=`<p class="popT" id="gpopT">${edit?'Beziehungslinie ändern':'Welches Interaktionsmuster? Dann zwei Personen anklicken (bei Pfeilen zuerst die Person, von der es ausgeht).'}</p><div class="row" role="radiogroup" aria-label="Interaktionsmuster">${Object.keys(GR).map(t=>`<label class="opt rl"><input type="radio" name="gr" value="${t}"${r&&r.t===t?' checked':''}><span><svg viewBox="0 0 46 14" fill="none">${gRelSvg(t)}</svg>${GR[t][0]}</span></label>`).join('')}</div>
   <div class="pb">${edit?'<button type="button" class="pri" data-x="ok">Fertig</button><button type="button" data-x="flip">Richtung umkehren</button><button type="button" data-x="del">Linie entfernen</button>':'<button type="button" data-x="cancel">Abbrechen</button>'}</div>`;gpop.hidden=false}
@@ -2353,12 +2406,14 @@ gpop.addEventListener('input',e=>{const t=e.target,k=t.dataset.k;
     else if(k==='death'){const v=t.value.trim(),r=gParse(v);p.dd=r.iso;p.dy=r.y;if(r.iso||r.y)p.dead=true;t.setCustomValidity(v&&!r.iso&&!r.y?'Bitte als Jahr (2018) oder Datum (10.01.2018) eingeben':'')}
     else if(k==='dead'){p.dead=t.checked;const di=gpop.querySelector('[data-k=death]');di.disabled=!p.dead;if(p.dead)di.focus()}
     else if(k)p[k]=t.type==='checkbox'?t.checked:t.value.trim();
+    if(k==='don'){const h=gpop.querySelector('.gdm');if(h)h.hidden=!p.don}
+    if(k==='dm')gn.p.forEach(o=>{if(o.pu===p.pu&&o.don)o.dm=p.dm});
     if(k==='ip'&&t.checked)gn.p.forEach(o=>{if(o!==p)o.ip=false});
     if(k==='pu'){p.pu=t.value?+t.value:null;if(p.pu&&!p.ct)p.ct='l';p.twin=null;gArrange(p.g)}
     if(k==='twin'){gn.p.forEach(o=>{if(o.twin===p.id)o.twin=null});p.twin=t.value?+t.value:null;if(p.twin){const j=gP(p.twin);j.twin=p.id}gArrange(p.g)}
     if(k==='birth'&&p.pu&&gYr(p.bd,p.by))gArrange(p.g);
     gAgeInfo(p);
-    if(t.name==='gf')p.f=t.value;if(t.name==='gct'){p.ct=t.value;const h=gpop.querySelector('.ghint');if(h)h.hidden=p.ct!=='p';if(p.ct==='p')p.fst=null}if(k==='age')p.age=t.value.replace(/\D/g,'');
+    if(t.name==='gf')p.f=t.value;if(t.name==='gil')['ill','illr','sub','subv','subr'].forEach(x=>p[x]=t.value.split(' ').includes(x));if(t.name==='gct'){p.ct=t.value;const h=gpop.querySelector('.ghint');if(h)h.hidden=p.ct!=='p';if(p.ct==='p')p.fst=null}if(k==='age')p.age=t.value.replace(/\D/g,'');
     gResolve(p.g);gDraw();gnChanged();gSay()}
   else if(gpop.dataset.k==='u'){const u=gUn(gsel.id);if(!u)return;if(t.name==='gu')u.t=t.value;if(k==='txt')u.txt=t.value.trim();gDraw();gnChanged()}
   else if(gpop.dataset.k==='r'){const r=gn.r.find(x=>x.id===gsel.id);if(r&&t.name==='gr'){r.t=t.value;gDraw();gnChanged()}}
@@ -2373,8 +2428,10 @@ document.querySelectorAll('[data-ga]').forEach(b=>b.onclick=()=>gAct(b.dataset.g
 $('#gEdit').onclick=()=>{if(gsel.k==='p')gOpenPerson();else if(gsel.k==='u')gOpenUnion();else if(gsel.k==='r')gOpenRel(true)};
 $('#gDel').onclick=gDelete;
 $('#gDet').onclick=()=>{gn.det=gn.det===false;[0,1,2,3].forEach(gResolve);gDraw();gnChanged()};
-$('#gRel').onclick=()=>{if(gRelMode){gRelMode=null;$('#gRel').classList.remove('on');gDraw();gSay();return}gOpenRel(false)};
-$('#gNew').onclick=()=>{gn=G0();gsel={k:'p',id:7};gRelMode=null;gpop.hidden=true;gDraw();gnChanged();gSay()};
+$('#gPair').onclick=()=>{const on=gRelMode&&gRelMode.pair;gPairEnd();$('#gRel').classList.remove('on');gpop.hidden=true;if(on){gDraw();gSay();return}
+  gRelMode={pair:true,sh:false,a:null};gsel={k:null};$('#gPair').classList.add('on');$('#gPair').setAttribute('aria-pressed','true');gDraw();$('#gstat').textContent='Paarlinie: erste Person anklicken, dann die zweite. Nochmals auf „Paarlinie“ bricht ab.'};
+$('#gRel').onclick=()=>{if(gRelMode&&gRelMode.pair)gPairEnd();if(gRelMode){gRelMode=null;$('#gRel').classList.remove('on');gDraw();gSay();return}gOpenRel(false)};
+$('#gNew').onclick=()=>{gn=G0();gsel={k:'p',id:7};gPairEnd();$('#gRel').classList.remove('on');gpop.hidden=true;gDraw();gnChanged();gSay()};
 document.addEventListener('pointerdown',e=>{if(e.target.isConnected&&!gpop.hidden&&!gpop.contains(e.target)&&!e.target.closest('#gsvg')&&!e.target.closest('.gtools button'))gpop.hidden=true});
 
 
@@ -2408,6 +2465,35 @@ const imgLoad=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(
 /* Graustufen mit Tonwertkorrektur: helle Flächen werden weiß, Linien schwarz */
 function toBW(img,w,h,lo=55,hi=232){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,w,h);g.drawImage(img,0,0,w,h);
   const d=g.getImageData(0,0,w,h),a=d.data;for(let i=0;i<a.length;i+=4){const al=a[i+3]/255,L=(0.299*a[i]+0.587*a[i+1]+0.114*a[i+2])*al+255*(1-al);let v=(L-lo)/(hi-lo)*255;v=v<0?0:v>255?255:v;a[i]=a[i+1]=a[i+2]=v;a[i+3]=255}g.putImageData(d,0,0);return c}
+/* Legende: nur Zeichen, die im Genogramm vorkommen; Zelle 90 x 76, Symbolmitte bei 45/50 */
+let gPersonSvg=()=>'',gDefs='';
+function gLegend(){const L=[],add=(on,l,svg)=>{if(on)L.push({l,svg:svg()})},C='#4A3A30',ps=gn.p,vis=p=>!(GSMALL.includes(p.f)||(p.f==='u'&&p.pu)),any=k=>ps.some(p=>p[k]&&vis(p));
+  const per=o=>()=>gPersonSvg({id:-1,n:'',f:'m',pu:1,...o}),ln=(d,x='',c=C)=>`<path d="${d}" stroke="${c}" stroke-width="2.2" fill="none"${x}/>`,da=' stroke-dasharray="5 3"',kind='<rect x="32" y="48" width="26" height="26" fill="#FFFDF8" stroke="#4A3A30" stroke-width="2.2"/>';
+  Object.keys(GF).forEach(f=>{if(f==='u'){add(ps.some(p=>p.f==='u'&&vis(p)),GF.u,per({f,pu:0}));add(ps.some(p=>p.f==='u'&&!vis(p)),'Kind, keine Information',()=>ln('M20,14H70M45,14V66'))}else add(ps.some(p=>p.f===f),GF[f],per({f}))});
+  add(any('ip'),'Indexperson (doppelte Linie)',per({ip:true}));add(any('dead'),'Verstorben',per({dead:true}));
+  add(ps.some(p=>p.ori&&GHUM.includes(p.f)&&vis(p)),'LGBTQ+: lesbisch, schwul, bisexuell, asexuell, queer',per({f:'w',ori:true}));add(any('bi'),'Bisexuell',per({f:'w',bi:true}));
+  GILL.forEach(([v,l])=>{if(v)add(ps.some(p=>vis(p)&&gIll(p)===v),l,per(Object.fromEntries(v.split(' ').map(k=>[k,true]))))});
+  add(any('secret'),'Familiengeheimnis',per({secret:true}));add(any('smoke'),'R = Raucher/in',per({smoke:true}));add(any('over'),'Ü = Übergewicht',per({over:true}));add(any('lang'),'S = Sprachprobleme',per({lang:true}));
+  add(any('migr'),'Einwanderung (zwei Wellen)',per({f:'w',pu:0,migr:true}));add(any('kult'),'Person, die in zwei oder mehr Kulturen lebt (eine Welle)',per({pu:0,kult:true}));
+  const ks=ps.filter(k=>k.pu&&gUn(k.pu)),tw=ks.filter(k=>k.twin&&ks.some(j=>j.id===k.twin&&j.pu===k.pu)),solo=ks.filter(k=>!tw.includes(k)&&!k.don);
+  add(solo.some(k=>k.ct!=='p'&&k.ct!=='a'),'Leibliches Kind',()=>ln('M15,14H75M45,14V48')+kind);
+  add(solo.some(k=>k.ct==='a'),'Adoptivkind',()=>ln('M15,14H75M42,14V48')+ln('M48,14V48',da)+kind);
+  add(ks.some(k=>k.ct==='p'),'Pflegekind',()=>ln('M15,14H75')+ln('M45,14V48',' stroke-dasharray="6 4"')+kind);
+  add(ks.some(k=>k.ct==='p'),'Pfeil zur Pflegefamilie bzw. zur Pflegeperson',()=>ln('M12,58C30,20 50,20 70,36')+`<path d="M78,43L65,40L73,30Z" fill="${C}"/>`);
+  const V='M45,14L22,50M45,14L68,50',vk='<circle cx="22" cy="60" r="10" fill="#FFFDF8" stroke="#4A3A30" stroke-width="2.2"/><circle cx="68" cy="60" r="10" fill="#FFFDF8" stroke="#4A3A30" stroke-width="2.2"/>';
+  const ein=k=>k.twid||ps.some(j=>j.id===k.twin&&j.twid);add(tw.some(k=>!ein(k)),'Zwillinge',()=>ln(V)+vk);add(tw.some(ein),'Eineiige Zwillinge',()=>ln(V+'M33.5,32H56.5')+vk);
+  add(ks.some(k=>k.don),'Zeugung mit Samenspende: Spender, gestrichelte Linie zur leiblichen Mutter und zum Kind',()=>`<circle cx="16" cy="14" r="11" fill="#FFFDF8" stroke="${C}" stroke-width="2.2"/><rect x="42" y="5" width="16" height="16" fill="#FFFDF8" stroke="${GRED}" stroke-width="2.2"/><rect x="36" y="50" width="22" height="22" fill="#FFFDF8" stroke="${C}" stroke-width="2.2"/>`+ln('M20,25V36H50M50,21V50',da,GRED)+ln('M44,36V50','',GRED));
+  const S=(x)=>`M${x-7},56L${x+7},34`,X='M36,36L54,54',um={getr:S(45),versT:S(45)+X,gesch:S(41)+S(49),versS:S(41)+S(49)+X};
+  Object.keys(GU).forEach(t=>add(gn.u.some(u=>u.b&&u.t===t&&gP(u.a)&&gP(u.b)),GU[t],()=>ln('M8,22V45H82V22',{zus:' stroke-dasharray="4 4"',fest:' stroke-dasharray="11 5"',affaere:' stroke-dasharray="4 4"'}[t]||'')+(um[t]?ln(um[t]):'')+(t==='affaere'?`<path d="M45,28L54,43H36Z" fill="${C}"/>`:'')));
+  add(gn.u.some(u=>u.b&&/∞/.test(u.txt||'')),'Heirat (mit Ort oder Jahr)',()=>`<text x="45" y="52" text-anchor="middle" font-size="40" fill="${C}">∞</text>`);
+  Object.keys(GR).forEach(t=>add(gn.r.some(r=>r.t===t&&gP(r.a)&&gP(r.b)),'Beziehung: '+GR[t][0],()=>`<g transform="translate(3,27) scale(1.83)">${gRelSvg(t)}</g>`));
+  add(Object.keys(GHH).some(h=>ps.some(p=>p.hh===h)||(gn.hhs&&gn.hhs[h])),'Gemeinsamer Haushalt',()=>'<ellipse cx="45" cy="42" rx="36" ry="26" fill="none" stroke="#5E8046" stroke-width="2.4" stroke-dasharray="8 6"/>');
+  return L}
+/* Zeichen als Schwarz-Weiß-Bilder für das PDF */
+async function gLegendShots(){const L=gLegend();if(!L.length)return L;const cw=90,ch=76,k=4,W=cw,H=ch*L.length;
+  const x=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="font-family:Helvetica,Arial,sans-serif">${gDefs}<rect width="${W}" height="${H}" fill="#fff"/>${L.map((e,i)=>`<svg y="${i*ch}" width="${cw}" height="${ch}" viewBox="0 0 ${cw} ${ch}">${e.svg}</svg>`).join('')}</svg>`;
+  const url=URL.createObjectURL(new Blob([x],{type:'image/svg+xml'}));try{const c=toBW(await imgLoad(url),W*k,H*k,60,226);
+    return L.map((e,i)=>{const d=document.createElement('canvas');d.width=cw*k;d.height=ch*k;d.getContext('2d').drawImage(c,0,-i*ch*k);return{l:e.l,img:d.toDataURL('image/png')}})}finally{URL.revokeObjectURL(url)}}
 async function genoShot(){if(!gBuilt)buildGeno();const keep=gsel;gsel={k:null};gDraw();const S=$('#gsvg');const vb=S.viewBox.baseVal,W=vb.width,H=vb.height;
   const C=S.cloneNode(true);gsel=keep;gDraw();C.setAttribute('width',W);C.setAttribute('height',H);C.setAttribute('style','font-family:Jost,Helvetica,Arial,sans-serif');C.querySelectorAll('[data-fa],.hhit').forEach(n=>n.remove());
   const x=new XMLSerializer().serializeToString(C);
@@ -2421,8 +2507,8 @@ async function brettShotBW(){let W=1800,H=1150,src,labels=[];
   return{c,w:W,h:H}}
 async function mapShotBW(){const C=$('#map').cloneNode(true);C.setAttribute('viewBox','0 0 1600 800');C.setAttribute('width',1600);C.setAttribute('height',800);C.removeAttribute('style');
   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(C)],{type:'image/svg+xml'}));try{const im=await imgLoad(url);return{c:toBW(im,2400,1200,25,250),w:1600,h:800}}finally{URL.revokeObjectURL(url)}}
-async function markPNG(){const inner=document.getElementById('mark').innerHTML,x=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" style="color:#5E784B">${inner}</svg>`;
-  const url=URL.createObjectURL(new Blob([x],{type:'image/svg+xml'}));try{const im=await imgLoad(url),c=document.createElement('canvas');c.width=c.height=240;c.getContext('2d').drawImage(im,0,0);return c.toDataURL('image/png')}finally{URL.revokeObjectURL(url)}}
+async function markPNG(){const inner=document.getElementById('mark').innerHTML.replace(/#7FC4C2/gi,'#1E2D3D'),x=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="640" height="640">${inner}</svg>`;
+  const url=URL.createObjectURL(new Blob([x],{type:'image/svg+xml'}));try{const im=await imgLoad(url),c=document.createElement('canvas');c.width=c.height=640;c.getContext('2d').drawImage(im,0,0);return c.toDataURL('image/png')}finally{URL.revokeObjectURL(url)}}
 const pdfDate=()=>{const d=new Date();return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+d.getFullYear()};
 const pdfSafe=s=>String(s).replace(/[\\/:*?"<>|]+/g,'-').replace(/\s+/g,' ').trim()||'Klient';
 async function buildBeratungPDF(k){const {jsPDF}=await loadJsPDF();const doc=new jsPDF({unit:'mm',format:'a4',orientation:'landscape',compress:true}),dt=pdfDate(),withMap=!!(mapEdited&&mapEdited()),bh=await bhPdf(),N=3+(bh?1:0)+(withMap?1:0);
@@ -2434,7 +2520,7 @@ async function buildBeratungPDF(k){const {jsPDF}=await loadJsPDF();const doc=new
   doc.setFont('helvetica','normal');doc.setFontSize(10.5);doc.text('Erstellt am '+dt,18,71);
   const field=(lab,val,x,y,w)=>{doc.setFontSize(8.5);doc.setTextColor(90);doc.text(lab.toUpperCase(),x,y);doc.setTextColor(0);doc.setFontSize(13);const L=doc.splitTextToSize(String(val||'–'),w);doc.text(L.slice(0,2),x,y+7);const h=7+(Math.min(L.length,2)-1)*5.5;doc.setDrawColor(175);doc.line(x,y+h+3.5,x+w,y+h+3.5);return y+h+13};
   let y=90;y=field('Klient/in',k.name,18,y,118);y=field('Telefon',k.tel,18,y,118);y=field('E-Mail',k.mail,18,y,118);
-  doc.setFontSize(9.5);doc.setTextColor(60);doc.text('Inhalt',18,y+4);doc.setTextColor(0);doc.text('Seite 2   Genogramm',18,y+11);doc.text('Seite 3   Familienbrett',18,y+17);if(bh)doc.text('Seite 4   Innere Bühne',18,y+23);if(withMap)doc.text(`Seite ${bh?5:4}   Innere Landkarte`,18,y+(bh?29:23));
+  doc.setFontSize(9.5);doc.setTextColor(60);doc.text('Inhalt',18,y+4);doc.setTextColor(0);doc.text('Seite 2   Genogramm mit Legende',18,y+11);doc.text('Seite 3   Familienbrett',18,y+17);if(bh)doc.text('Seite 4   Innere Bühne',18,y+23);if(withMap)doc.text(`Seite ${bh?5:4}   Innere Landkarte`,18,y+(bh?29:23));
   /* rechte Spalte */
   const X=153,Wr=118;doc.setDrawColor(0);doc.setLineWidth(.25);doc.roundedRect(X-7,50,133,140,3,3);
   doc.setFont('helvetica','bold');doc.setFontSize(12);doc.text('Terminanmeldung',X,61);doc.setFont('helvetica','normal');
@@ -2444,10 +2530,14 @@ async function buildBeratungPDF(k){const {jsPDF}=await loadJsPDF();const doc=new
     row('Angemeldet am',k.at);row('Format',k.fmt);row('Bevorzugte Zeit',k.time);
     if(k.msg){doc.setFontSize(8.5);doc.setTextColor(90);doc.text('NACHRICHT',X,yr);doc.setTextColor(0);doc.setFontSize(10.5);const L=doc.splitTextToSize(k.msg,Wr),room=Math.max(1,Math.floor((184-(yr+6))/4.6)+1);let out=L.slice(0,room);if(L.length>room)out[out.length-1]=out[out.length-1].replace(/\s*\S*$/,' …');doc.text(out,X,yr+6,{lineHeightFactor:1.25})}}
   doc.setFontSize(8.5);doc.setTextColor(90);doc.text('Vertraulich – nur für die Beratung bestimmt.',18,203);doc.text('Seite 1 von '+N,279,203,{align:'right'});doc.setTextColor(0);
-  const pageImg=(title,shot,n)=>{doc.addPage('a4','landscape');doc.setFont('helvetica','bold');doc.setFontSize(15);doc.text(title,15,17);doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(70);doc.text(`${k.name} · ${dt}`,282,17,{align:'right'});doc.setTextColor(0);doc.setDrawColor(0);doc.setLineWidth(.3);doc.line(15,21,282,21);
-    const mw=267,mh=170,r=Math.min(mw/shot.w,mh/shot.h),w=shot.w*r,h=shot.h*r;doc.addImage(shot.c.toDataURL('image/jpeg',.92),'JPEG',15+(mw-w)/2,26+(mh-h)/2,w,h);
+  const pageImg=(title,shot,n,leg=[])=>{doc.addPage('a4','landscape');doc.setFont('helvetica','bold');doc.setFontSize(15);doc.text(title,15,17);doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(70);doc.text(`${k.name} · ${dt}`,282,17,{align:'right'});doc.setTextColor(0);doc.setDrawColor(0);doc.setLineWidth(.3);doc.line(15,21,282,21);
+    /* Legende unter dem Bild: Zeilenhöhe nach dem längsten Text */
+    const cols=leg.length>20?5:4,cw=267/cols;doc.setFontSize(8);const LT=leg.map(e=>doc.splitTextToSize(e.l,cw-14)),rh=[];LT.forEach((t,i)=>{const z=Math.floor(i/cols);rh[z]=Math.max(rh[z]||8.4,t.length*3.2+1.6)});
+    const lh=leg.length?rh.reduce((a,b)=>a+b,0)+8:0;if(leg.length){let y=198-lh;doc.setDrawColor(150);doc.setLineWidth(.2);doc.line(15,y,282,y);doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text('Legende',15,y+4.8);doc.setFont('helvetica','normal');doc.setFontSize(8);y+=7;
+      leg.forEach((e,i)=>{const z=Math.floor(i/cols),yy=y+rh.slice(0,z).reduce((a,b)=>a+b,0),xx=15+(i%cols)*cw;doc.addImage(e.img,'PNG',xx,yy+(rh[z]-7.9)/2,9.36,7.9);doc.text(LT[i],xx+11,yy+rh[z]/2+1-(LT[i].length-1)*1.6,{lineHeightFactor:1.13})})}
+    const mw=267,mh=170-(lh?lh+1:0),r=Math.min(mw/shot.w,mh/shot.h),w=shot.w*r,h=shot.h*r;doc.addImage(shot.c.toDataURL('image/jpeg',.92),'JPEG',15+(mw-w)/2,26+(mh-h)/2,w,h);
     doc.setFontSize(8.5);doc.setTextColor(90);doc.text('SystemKoffer – Systemische Methoden',15,203);doc.text(`Seite ${n} von ${N}`,282,203,{align:'right'});doc.setTextColor(0)};
-  pageImg('Genogramm',await genoShot(),2);
+  pageImg('Genogramm',await genoShot(),2,await gLegendShots());
   pageImg('Familienbrett',await brettShotBW(),3);
   if(bh){const url=URL.createObjectURL(new Blob([bh.svg],{type:'image/svg+xml'}));let c;try{const im=await imgLoad(url);c=toBW(im,1800,1800,10,190)}finally{URL.revokeObjectURL(url)}
     doc.addPage('a4','landscape');doc.setFont('helvetica','bold');doc.setFontSize(15);doc.text('Innere Bühne',15,17);doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(70);doc.text(`${k.name} · ${dt}`,282,17,{align:'right'});doc.setTextColor(0);doc.setDrawColor(0);doc.setLineWidth(.3);doc.line(15,21,282,21);
